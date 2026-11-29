@@ -156,8 +156,13 @@
 
   /* Offers - old style */
   .offers-grid { display: grid; gap: 20px; }
-  @media (min-width: 640px) { .offers-grid { grid-template-columns: 1fr 1fr; } }
-  @media (min-width: 960px) { .offers-grid { grid-template-columns: 1fr 1fr 1fr; } }
+  @media (min-width: 960px) {
+    #offres .wrap { max-width: 1060px; }
+    .offers-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .offer { display: flex; flex-direction: column; align-items: flex-start; }
+    .offer .see-steps { margin-top: auto; padding-top: 14px; }
+    #offres .discount-box { max-width: 672px; margin-left: auto; margin-right: auto; }
+  }
   .steps-tabs { display: flex; justify-content: center; gap: 6px; margin: 24px auto 0; background: rgba(0,0,0,0.18); border-radius: 999px; padding: 5px; width: fit-content; max-width: 100%; }
   .steps-tabs button { font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 13.5px; border: 0; border-radius: 999px; padding: 10px 16px; cursor: pointer; background: transparent; color: var(--sand-light); }
   .steps-tabs button.active { background: var(--peach); color: var(--brown-deep); }
