@@ -157,6 +157,12 @@
   /* Offers - old style */
   .offers-grid { display: grid; gap: 20px; }
   @media (min-width: 640px) { .offers-grid { grid-template-columns: 1fr 1fr; } }
+  @media (min-width: 960px) { .offers-grid { grid-template-columns: 1fr 1fr 1fr; } }
+  .steps-tabs { display: flex; justify-content: center; gap: 6px; margin: 24px auto 0; background: rgba(0,0,0,0.18); border-radius: 999px; padding: 5px; width: fit-content; max-width: 100%; }
+  .steps-tabs button { font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 13.5px; border: 0; border-radius: 999px; padding: 10px 16px; cursor: pointer; background: transparent; color: var(--sand-light); }
+  .steps-tabs button.active { background: var(--peach); color: var(--brown-deep); }
+  .steps[hidden] { display: none; }
+  .see-steps { display: inline-block; margin-top: 14px; font-size: 14px; font-weight: 700; color: var(--brown-deep); text-decoration: underline; cursor: pointer; }
   .offer {
     border: 2px solid var(--brown-deep);
     border-radius: var(--radius);
@@ -224,11 +230,11 @@
   .step p { margin: 8px 0 0; font-size: 15.5px; color: var(--ink); }
   .step .callout {
     margin-top: 12px;
-    background: var(--brown-deep);
+    background: var(--peach);
     border-radius: 10px;
     padding: 10px 14px;
     font-size: 14px;
-    color: var(--sand-light);
+    color: var(--brown-deep);
   }
 
   /* FAQ */
@@ -248,6 +254,17 @@
   .insta-cta p { color: var(--brown-mid); max-width: 40ch; margin: 14px auto 0; }
 
   footer { text-align: center; padding: 30px 0; font-size: 13.5px; color: var(--brown-mid); }
+
+  /* Tailles ajustées sur téléphone */
+  @media (max-width: 639px) {
+    body { font-size: 16px; }
+    .hero h1, h2.title { font-size: 21px; }
+    .hero h1 .script { font-size: 24px; }
+    .offer h3, .step h3 { font-size: 17px; }
+    .offer .price { font-size: 26px; }
+    .faq-item h3 { font-size: 16px; }
+    .step p, .faq-item p, .discount-box { font-size: 15px; }
+  }
 </style>
 </head>
 <body>
@@ -269,11 +286,11 @@
 <section class="block-peach" id="offres">
   <div class="wrap">
     <span class="eyebrow-label">Mes offres</span>
-    <h2 class="title">Deux façons de mieux le comprendre</h2>
+    <h2 class="title">Trois façons de mieux le comprendre</h2>
     <div class="offers-grid">
 
       <div class="offer">
-        <span class="tag">Le plus complet</span>
+        <span class="tag">Tu reçois</span>
         <h3>La Communication Complète</h3>
         <div class="price">50€</div>
         <ul>
@@ -282,10 +299,24 @@
           <li>C'est simple, concret, et ça change la dynamique entre vous</li>
           <li>Tu reçois un vocal de la connexion et une fiche récap que tu gardes</li>
         </ul>
+        <a class="see-steps" data-goto="classique">Comment ça se passe ? →</a>
       </div>
 
       <div class="offer">
-        <span class="tag">Format court</span>
+        <span class="tag">Tu participes</span>
+        <h3>La Communication en Direct</h3>
+        <div class="price">70€</div>
+        <ul>
+          <p><b>Tes questions, ses ressentis.</b> Et toi, dans l'échange.</p>
+          <li>Je me connecte à ton animal juste avant notre appel</li>
+          <li>45 min ensemble, par tél ou visio : tu poses tes questions et tu rebondis sur le moment</li>
+          <li>Tu reçois une fiche récap que tu gardes, sous 2 à 3 jours</li>
+        </ul>
+        <a class="see-steps" data-goto="direct">Comment ça se passe ? →</a>
+      </div>
+
+      <div class="offer">
+        <span class="tag">Tu le préviens</span>
         <h3>Le Message <br> Express</h3>
         <div class="price">25€</div>
         <ul>
@@ -294,6 +325,7 @@
           <li>Il est impliqué, rassuré, toi aussi</li>
           <li>Tu reçois un vocal de la connexion</li>
         </ul>
+        <a class="see-steps" data-goto="express">Comment ça se passe ? →</a>
       </div>
 
     </div>
@@ -306,15 +338,21 @@
   </div>
 </section>
 
-<section class="block-brown">
+<section class="block-brown" id="deroule">
   <div class="wrap">
     <span class="eyebrow-label">Comment ça se passe ?</span>
     <h2 class="title">Le déroulé d'une séance</h2>
-    <div class="steps">
+    <div class="steps-tabs" role="tablist">
+      <button type="button" class="active" data-tab="classique">Complète</button>
+      <button type="button" data-tab="direct">En Direct</button>
+      <button type="button" data-tab="express">Express</button>
+    </div>
+    <div class="steps" data-steps="classique">
       <div class="step">
         <span class="tag2">Avant la séance</span>
         <h3>Tu me donnes quelques infos</h3>
-        <p>Tu choisis ton créneau sur Calendly.<br>Tu me donnes quelques infos sur ton animal, tes questions et une photo de lui. <br><Et si tu as besoin, on définit tes questions ensemble. C'est tout.</p>
+        <p>Tu réserves sur Calendly et tu me donnes quelques infos sur ton animal, tes éventuelles questions et une photo de lui.</p>
+        <div class="callout">💡 Si tu as besoin, on définit tes questions ensemble.</div>
       </div>
       <div class="step">
         <span class="tag2">Le jour de la comm'</span>
@@ -325,7 +363,45 @@
       <div class="step">
         <span class="tag2">Après la séance</span>
         <h3>Tu reçois ton compte-rendu</h3>
-        <p>Une fois la communication terminée, je t'envoie un vocal détaillé où je te raconte tout — sensations, émotions, messages — et une fiche récapitulative à garder (Comm. complète).</p>
+        <p>Une fois la communication terminée, je t'envoie un vocal détaillé où je te raconte tout — sensations, émotions, messages — et une fiche récapitulative à garder.</p>
+      </div>
+    </div>
+
+    <div class="steps" data-steps="express" hidden>
+      <div class="step">
+        <span class="tag2">Avant la séance</span>
+        <h3>Tu me donnes un maximum d'infos</h3>
+        <p>Tu réserves sur Calendly et tu me donnes un maximum d'infos sur le changement à venir : ce qui va se passer, quand, et ce qui va changer pour ton animal. Plus une photo de lui.</p>
+      </div>
+      <div class="step">
+        <span class="tag2">Le jour de la comm'</span>
+        <h3>Pas besoin d'être disponible</h3>
+        <p>Je passe le message dans la semaine, lorsque je sens que c'est le bon moment pour ton animal et moi.</p>
+        <div class="callout">💡 Le créneau choisi indique juste la semaine de la communication, pas une heure fixe. Toi, tu continues ta vie normalement.</div>
+      </div>
+      <div class="step">
+        <span class="tag2">Après la séance</span>
+        <h3>Tu reçois un vocal</h3>
+        <p>Une fois le message passé, je t'envoie un court vocal où je te raconte comment ça s'est passé.</p>
+      </div>
+    </div>
+
+    <div class="steps" data-steps="direct" hidden>
+      <div class="step">
+        <span class="tag2">Avant la séance</span>
+        <h3>Tu choisis ton heure</h3>
+        <p>Tu réserves une vraie heure de rendez-vous sur Calendly et tu m'envoies une photo de ton animal.<br>Tu peux m'envoyer tes questions ou on les prépare ensemble en début d'appel.</p>
+      </div>
+      <div class="step">
+        <span class="tag2">Le jour de la comm'</span>
+        <h3>On échange en direct</h3>
+        <p>15 min avant, je me connecte seule à ton animal.<br>Quand on se retrouve, je suis déjà avec lui : on ne perd pas de temps. Puis on échange 45 min, par tél ou visio, une question à la fois.</p>
+        <div class="callout">💡 Si je sens que la connexion ne se fait pas bien, je te le dis franchement et on décale, sans frais.</div>
+      </div>
+      <div class="step">
+        <span class="tag2">Après la séance</span>
+        <h3>Tu reçois ta fiche récap</h3>
+        <p>Sous 2 à 3 jours, je t'envoie une fiche récap avec l'essentiel de notre échange, à garder.</p>
       </div>
     </div>
   </div>
@@ -335,6 +411,11 @@
   <div class="wrap">
     <span class="eyebrow-label">Questions fréquentes</span>
     <h2 class="title">Ce qu'on me demande souvent</h2>
+
+    <div class="faq-item">
+      <h3>Comm Complète ou Comm en Direct ?</h3>
+      <p>Avec la Complète, tu n'as pas besoin d'être disponible : je fais la comm dans la semaine et tu reçois un vocal + une fiche récap. Avec la Direct, tu bloques 45 min à une heure précise, au calme, par tél ou visio : tu poses tes questions et tu rebondis sur le moment. Tu reçois ensuite une fiche récap.</p>
+    </div>
 
     <div class="faq-item">
       <h3>Qu'est-ce que tu ne fais pas ?</h3>
@@ -430,5 +511,15 @@ Je recommande son sérieux et sa douceur !</p>
   <a href="https://aura-animale.github.io/cgv.html">CGV</a>
 </footer>
   
+<script>
+(function(){
+  function show(tab){
+    document.querySelectorAll('.steps-tabs button').forEach(function(b){ b.classList.toggle('active', b.dataset.tab===tab); });
+    document.querySelectorAll('.steps[data-steps]').forEach(function(el){ el.hidden = el.dataset.steps!==tab; });
+  }
+  document.querySelectorAll('.steps-tabs button').forEach(function(b){ b.addEventListener('click', function(){ show(b.dataset.tab); }); });
+  document.querySelectorAll('.see-steps').forEach(function(a){ a.addEventListener('click', function(){ show(a.dataset.goto); document.getElementById('deroule').scrollIntoView({behavior:'smooth'}); }); });
+})();
+</script>
 </body>
 </html>
