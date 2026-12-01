@@ -175,6 +175,11 @@
     font-size: 10.5px; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase;
     color: var(--brown-deep); background: var(--peach); padding: 2px 9px; border-radius: 6px; white-space: nowrap;
   }
+  @media (max-width: 520px) {
+    .st-top { flex-wrap: nowrap; gap: 8px; }
+    .step h3 { flex: 1 1 auto; min-width: 0; font-size: 14.5px; line-height: 1.25; }
+    .step .dur { flex: none; font-size: 9px; letter-spacing: 0.02em; padding: 3px 7px; white-space: normal; text-align: center; line-height: 1.25; max-width: 104px; }
+  }
   .teaser { display: block; margin-top: 3px; font-size: 13px; color: var(--brown-mid); line-height: 1.4; }
   .step p { margin: 12px 0 0; padding-top: 12px; border-top: 1.5px solid var(--line); font-size: 14px; }
   .hint { text-align: center; font-size: 12.5px; color: var(--brown-mid); margin: -12px 0 18px; }
