@@ -1,5 +1,6 @@
 <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Caveat:wght@600;700&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
+section:has(#aura-lp), div[id^="row-"]:has(#aura-lp) { padding-left: 0 !important; padding-right: 0 !important; }
 #aura-lp { text-align: left; }
 #aura-lp section, #aura-lp header, #aura-lp footer, #aura-lp div { background: none; margin: 0; border: 0; box-shadow: none; }
 #aura-lp {
