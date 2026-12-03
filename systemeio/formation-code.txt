@@ -1,0 +1,403 @@
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Caveat:wght@600;700&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+#aura-lp section, #aura-lp header, #aura-lp footer, #aura-lp div { background: none; margin: 0; border: 0; box-shadow: none; }
+#aura-lp {
+    --brown-deep: #6b4a34;
+    --brown-mid: #7a583c;
+    --ink: #2b1c12;
+    --sand-light: #f7f1e6;
+    --page-bg: #F7CFAE;
+    --pink: #F4C6C0;
+    --peach: #F6CDA0;
+    --lavender: #E4E5F1;
+    --taupe: #8C7C6D;
+    --line: rgba(43,28,18,0.14);
+    --radius: 16px;
+    color-scheme: light;
+  }
+#aura-lp, #aura-lp * { box-sizing: border-box; }
+#aura-lp { scroll-behavior: smooth; }
+#aura-lp {
+    margin: 0;
+    background: var(--sand-light);
+    color: var(--ink);
+    font-family: 'Montserrat', 'Helvetica Neue', Arial, sans-serif;
+    font-size: 15.5px;
+    line-height: 1.55;
+  }
+#aura-lp h1, #aura-lp h2, #aura-lp h3 {
+    font-family: 'Archivo Black', 'Arial Black', sans-serif;
+    font-weight: 400;
+    line-height: 1.18;
+    margin: 0;
+    color: var(--ink);
+    text-wrap: balance;
+  }
+#aura-lp .script { font-family: 'Caveat', 'Segoe Print', cursive; font-weight: 600; }
+#aura-lp a { color: inherit; }
+#aura-lp img { max-width: 100%; display: block; }
+#aura-lp .wrap {
+    max-width: 720px; margin: 0 auto;
+    padding-left: max(24px, env(safe-area-inset-left, 0px));
+    padding-right: max(24px, env(safe-area-inset-right, 0px));
+  }
+#aura-lp section { padding-block: 38px; }
+#aura-lp header { padding-block: 18px 0; text-align: center; }
+#aura-lp .logo { width: 150px; margin: 0 auto; }
+#aura-lp .hero { padding-block: 8px 34px; text-align: center; }
+#aura-lp .eyebrow {
+    font-weight: 700; font-size: 11.5px; letter-spacing: 0.14em; text-transform: uppercase;
+    color: var(--brown-mid); display: block; margin-bottom: 10px;
+  }
+#aura-lp .hero h1 { font-size: clamp(20px, 5.4vw, 32px); max-width: 22ch; margin: 0 auto; }
+#aura-lp .hero h1 .script { display: block; font-size: clamp(25px, 6.5vw, 38px); color: var(--brown-deep); margin-top: 4px; }
+#aura-lp .hero p { margin: 16px auto 0; color: var(--brown-mid); max-width: 48ch; font-size: 14.5px; }
+#aura-lp .hero .btn { margin-top: 22px; }
+#aura-lp .places { display: block; margin-top: 10px; font-size: 12.5px; color: var(--brown-mid); font-weight: 600; }
+#aura-lp .facts { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin-top: 18px; }
+#aura-lp .fact { background: rgba(255,255,255,0.75); color: var(--brown-deep); border-radius: 999px; padding: 6px 12px; font-size: 13px; font-weight: 700; box-shadow: 0 3px 10px rgba(107,74,52,0.12); white-space: nowrap; }
+#aura-lp .places s { color: var(--taupe); font-weight: 500; }
+#aura-lp .places small { display: block; margin-top: 2px; font-size: 11.5px; font-weight: 500; }
+#aura-lp .total {
+    margin-top: 16px; border: 2px dashed var(--brown-deep); border-radius: var(--radius);
+    padding: 11px 14px; text-align: center; font-weight: 700; font-size: 13.5px; font-variant-numeric: tabular-nums;
+  }
+#aura-lp .btn {
+    display: inline-block; background: var(--brown-deep); color: var(--sand-light);
+    text-decoration: none; padding: 13px 28px; border-radius: 999px;
+    font-weight: 700; font-size: 14.5px; border: 2px solid var(--brown-deep);
+    transition: all 0.15s ease;
+  }
+#aura-lp .btn:hover, #aura-lp .btn:focus-visible { background: transparent; color: var(--brown-deep); }
+#aura-lp .btn:focus-visible { outline: 3px solid var(--peach); outline-offset: 3px; }
+#aura-lp .block-brown .btn { background: var(--peach); color: var(--brown-deep); border-color: var(--peach); }
+#aura-lp .block-brown .btn:hover, #aura-lp .block-brown .btn:focus-visible { background: transparent; color: var(--peach); }
+#aura-lp .block-brown { background: var(--brown-deep); color: var(--sand-light); }
+#aura-lp .block-brown h2, #aura-lp .block-brown h3 { color: var(--sand-light); }
+#aura-lp .block-lavender { background: var(--lavender); }
+#aura-lp .block-pink { background: var(--pink); }
+#aura-lp .block-peach { background: var(--page-bg); }
+#aura-lp .eyebrow-label {
+    font-weight: 700; font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase;
+    color: var(--brown-mid); display: block; text-align: center; margin-bottom: 6px;
+  }
+#aura-lp .block-brown .eyebrow-label { color: var(--peach); }
+#aura-lp h2.title { font-size: clamp(19px, 5vw, 27px); text-align: center; margin-bottom: 18px; }
+#aura-lp .lead { text-align: center; max-width: 52ch; margin: -14px auto 28px; color: var(--brown-mid); }
+#aura-lp .profiles { display: grid; gap: 14px; }
+@media (min-width: 640px) {#aura-lp .profiles { grid-template-columns: repeat(3, 1fr); }
+ }
+#aura-lp .profile { background: var(--sand-light); border-radius: var(--radius); padding: 20px; }
+#aura-lp .profile .ico { font-size: 22px; }
+#aura-lp .profile h3 { font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 16px; margin-top: 6px; }
+#aura-lp .profile p { margin: 6px 0 0; font-size: 14.5px; color: var(--brown-mid); }
+#aura-lp .pitch { max-width: 52ch; margin: 0 auto; text-align: center; display: grid; gap: 14px; }
+#aura-lp .pitch p { margin: 0; font-size: 17px; }
+#aura-lp .pitch .punch { font-family: 'Archivo Black', 'Arial Black', sans-serif; font-size: 16px; line-height: 1.35; color: var(--brown-deep); background: var(--sand-light); border-radius: var(--radius); padding: 18px 20px; margin-top: 8px; }
+#aura-lp .checks { list-style: none; margin: 0 auto; padding: 0; display: grid; gap: 12px; text-align: left; max-width: 44ch; }
+#aura-lp .checks li { display: flex; gap: 12px; align-items: flex-start; font-size: 15.5px; }
+#aura-lp .checks li::before { content: "✓"; flex: none; width: 26px; height: 26px; border-radius: 50%; background: var(--brown-deep); color: var(--sand-light); display: grid; place-items: center; font-size: 14px; font-weight: 800; margin-top: 1px; }
+#aura-lp .checks small { display: block; color: var(--brown-mid); font-size: 13px; }
+#aura-lp .chips-label { font-size: 13px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--brown-mid); margin-top: 10px; }
+#aura-lp .chips { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 8px; }
+#aura-lp .chip { background: var(--sand-light); border-radius: 999px; padding: 6px 14px; font-size: 14px; font-weight: 600; }
+#aura-lp .promise { text-align: center; }
+#aura-lp .promise blockquote {
+    margin: 0 auto; max-width: 30ch;
+    font-family: 'Archivo Black', 'Arial Black', sans-serif;
+    font-size: clamp(18px, 4.6vw, 25px); line-height: 1.3;
+  }
+#aura-lp .promise .script { display: block; color: var(--peach); font-size: 25px; margin-top: 14px; }
+#aura-lp .glance { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin-top: 18px; }
+@media (max-width: 330px) {#aura-lp .glance { grid-template-columns: repeat(2, 1fr); }
+ }
+#aura-lp .tile { background: var(--page-bg); border-radius: 12px; padding: 10px 2px; box-shadow: 0 6px 16px rgba(107,74,52,0.14); }
+#aura-lp .tile b { display: block; font-family: 'Archivo Black', 'Arial Black', sans-serif; font-weight: 400; font-size: 15px; line-height: 1.1; color: var(--brown-deep); white-space: nowrap; }
+#aura-lp .tile span { display: block; white-space: nowrap; font-size: 11.5px; font-weight: 600; line-height: 1.3; color: var(--brown-mid); margin-top: 4px; }
+#aura-lp .glance-note { margin: 10px 0 0 !important; font-size: 12.5px !important; font-weight: 600; }
+#aura-lp .jump { display: flex; justify-content: center; gap: 22px; margin-top: 14px; font-size: 13px; font-weight: 700; }
+#aura-lp .jump a { color: var(--brown-deep); text-decoration: underline; text-underline-offset: 4px; text-decoration-color: var(--peach); text-decoration-thickness: 2px; }
+#aura-lp .months-card { background: var(--sand-light); border-radius: var(--radius); padding: 4px 18px; box-shadow: 0 6px 18px rgba(107,74,52,0.12); }
+#aura-lp .months { display: grid; }
+#aura-lp .month { display: flex; flex-direction: column; padding: 16px 0; border-bottom: 1.5px solid var(--line); }
+#aura-lp .month:last-child { border-bottom: 0; }
+#aura-lp .month .m { align-self: flex-start; font-size: 10.5px; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; color: var(--brown-deep); background: var(--peach); padding: 3px 10px; border-radius: 6px; }
+#aura-lp .month h3 { font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 15px; margin-top: 8px; }
+#aura-lp .month p { flex: 1; margin: 4px 0 0; font-size: 13.5px; line-height: 1.45; color: var(--brown-mid); }
+#aura-lp .month .take { margin-top: 8px; font-size: 13.5px; line-height: 1.45; font-weight: 600; color: var(--brown-deep); }
+@media (min-width: 640px) {#aura-lp .months-card { padding: 22px 26px; }
+#aura-lp .months { grid-template-columns: repeat(3, 1fr); gap: 28px; position: relative; }
+#aura-lp .months::before { content: ""; position: absolute; left: 0; right: 0; top: 11px; height: 3px; border-radius: 2px; background: linear-gradient(90deg, var(--peach), rgba(246,205,160,0.35)); }
+#aura-lp .month { border-bottom: 0; padding: 0; }
+#aura-lp .month .m { position: relative; box-shadow: 0 0 0 8px var(--sand-light); }
+#aura-lp .month h3 { margin-top: 18px; }
+#aura-lp .month .take { margin-top: 12px; padding-top: 12px; border-top: 1.5px solid var(--line); }
+
+  }
+#aura-lp .recap-label { text-align: center; font-size: 12.5px; font-weight: 700; color: var(--brown-mid); margin: 18px 0 0; }
+#aura-lp .steps { display: grid; gap: 12px; }
+#aura-lp details > summary { list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 14px; }
+#aura-lp details > summary::-webkit-details-marker { display: none; }
+#aura-lp details > summary::after {
+    content: "+"; flex: none; width: 30px; height: 30px; border-radius: 50%; background: var(--peach); color: var(--brown-deep);
+    display: grid; place-items: center; font-weight: 800; font-size: 18px; line-height: 1;
+  }
+#aura-lp details[open] > summary::after { content: "–"; }
+#aura-lp details > summary:focus-visible { outline: 3px solid var(--brown-deep); outline-offset: 4px; border-radius: 8px; }
+#aura-lp .step { background: rgba(255,255,255,0.78); border-radius: var(--radius); padding: 16px 18px; box-shadow: 0 6px 18px rgba(107,74,52,0.12); }
+#aura-lp .st { min-width: 0; flex: 1; }
+#aura-lp .st-top { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; }
+#aura-lp .step h3 { font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 15px; }
+#aura-lp .step .dur {
+    margin-left: auto;
+    font-size: 10.5px; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase;
+    color: var(--brown-deep); background: var(--peach); padding: 2px 9px; border-radius: 6px; white-space: nowrap;
+  }
+@media (max-width: 520px) {#aura-lp .st-top { flex-direction: column; align-items: flex-start; gap: 5px; }
+#aura-lp .step .dur { margin-left: -10px; font-size: 11px; font-weight: 500; letter-spacing: 0; text-transform: none; background: transparent; color: var(--brown-mid); border: 1px solid rgba(122,88,60,0.35); border-radius: 999px; padding: 1px 9px; white-space: nowrap; }
+#aura-lp .step .teaser { margin-top: 6px; }
+
+  }
+#aura-lp .teaser { display: block; margin-top: 3px; font-size: 13px; color: var(--brown-mid); line-height: 1.4; }
+#aura-lp .step p { margin: 12px 0 0; padding-top: 12px; border-top: 1.5px solid var(--line); font-size: 14px; }
+#aura-lp .hint { text-align: center; font-size: 12.5px; color: var(--brown-mid); margin: -12px 0 18px; }
+#aura-lp .phones {position:relative;display:flex;justify-content:center;align-items:flex-start;margin:22px -6px 6px;padding:18px 0 26px}
+#aura-lp .phones::before {content:"";position:absolute;left:50%;top:50%;width:250px;height:250px;transform:translate(-50%,-48%);background:radial-gradient(circle,#F7CFAE 0%,rgba(247,207,174,0) 68%);z-index:0}
+#aura-lp .phone {position:relative;z-index:1;width:150px;flex:none;padding:5px;border-radius:30px;
+ background:linear-gradient(145deg,#6b4a34 0%,#2b1c12 45%,#442b1c 100%);
+ box-shadow:0 1px 0 rgba(255,255,255,.35) inset,0 0 0 1px rgba(43,28,18,.55),0 18px 30px -8px rgba(43,28,18,.45),0 6px 12px rgba(107,74,52,.25)}
+#aura-lp .phone::before, #aura-lp .phone::after {content:"";position:absolute;width:3px;background:#2b1c12;border-radius:2px}
+#aura-lp .phone::before {left:-2.5px;top:62px;height:22px;box-shadow:0 30px 0 #2b1c12}
+#aura-lp .phone::after {right:-2.5px;top:80px;height:34px}
+#aura-lp .phone .scr {position:relative;border-radius:25px;overflow:hidden;background:#fbf7f2;aspect-ratio:7/15}
+#aura-lp .phone .scr img {display:block;width:100%;height:100%;object-fit:cover;object-position:top}
+#aura-lp .phone .scr::after {content:"";position:absolute;left:50%;top:6px;width:44px;height:12px;border-radius:8px;background:#120a05;transform:translateX(-50%)}
+#aura-lp .phone.p1 {transform:rotate(-4deg) translateY(10px);margin-right:-14px}
+#aura-lp .phone.p2 {transform:rotate(3.5deg) translateY(-4px)}
+#aura-lp .step .phones-cap {font-style:italic;text-align:center;font-size:12px;color:var(--taupe);margin:2px 0 0;border:0;padding:0}
+#aura-lp .args { display: grid; gap: 10px; grid-template-columns: 1fr 1fr; }
+#aura-lp .arg { background: var(--sand-light); border-radius: var(--radius); padding: 14px 14px; color: var(--ink); box-shadow: 0 6px 18px rgba(107,74,52,0.1); }
+#aura-lp .arg h3 { font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 14px; color: var(--ink); }
+#aura-lp .arg p { margin: 5px 0 0; font-size: 12.5px; line-height: 1.5; color: var(--brown-mid); }
+#aura-lp .price-card {
+    border: 2px solid var(--brown-deep); border-radius: var(--radius);
+    padding: 30px 24px; background: var(--sand-light); text-align: center; box-shadow: 0 10px 28px rgba(107,74,52,0.16);
+  }
+#aura-lp .tag {
+    display: inline-block; font-size: 10.5px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase;
+    color: var(--brown-deep); background: var(--peach); padding: 4px 10px; border-radius: 6px;
+  }
+#aura-lp .price-card h3 { font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 17px; margin-top: 12px; }
+#aura-lp .price { font-family: 'Archivo Black', sans-serif; font-size: 36px; color: var(--brown-deep); margin: 8px 0 18px; font-variant-numeric: tabular-nums; }
+#aura-lp .price s { font-family: 'Montserrat', sans-serif; font-size: 17px; font-weight: 600; color: var(--taupe); margin-left: 8px; white-space: nowrap; }
+#aura-lp .price .g { font-family: 'Montserrat', sans-serif; font-size: 13px; font-weight: 600; color: var(--brown-mid); display: block; margin: 4px 0 0; }
+#aura-lp .price-note { font-size: 14px; color: var(--brown-mid); margin: 4px 0 20px; }
+#aura-lp .option {
+    margin-top: 20px; border: 2.5px dashed var(--brown-deep); border-radius: var(--radius);
+    padding: 14px 18px; text-align: center; font-size: 13.5px;
+  }
+#aura-lp .option b { display: block; font-size: 14px; }
+#aura-lp .about-grid { display: flex; flex-direction: column; align-items: center; gap: 20px; text-align: center; }
+@media (min-width: 640px) {#aura-lp .about-grid { flex-direction: row; text-align: left; align-items: flex-start; gap: 32px; }
+ }
+#aura-lp .about-photo { width: 120px; height: 120px; border-radius: 50%; overflow: hidden; flex-shrink: 0; border: 4px solid var(--sand-light); }
+#aura-lp .about-photo img { width: 100%; height: 100%; object-fit: cover; }
+#aura-lp .about-text { min-width: 0; }
+#aura-lp .about-text h2 { font-size: clamp(18px, 4.5vw, 25px); }
+#aura-lp .about-text .script { font-size: 24px; color: var(--brown-deep); }
+#aura-lp .about-text p { margin: 10px 0 0; font-size: 14px; }
+#aura-lp .faq-item { border-bottom: 1.5px solid var(--line); padding-block: 16px; }
+#aura-lp .faq-item:first-of-type { border-top: 1.5px solid var(--line); }
+#aura-lp .faq-item h3 { font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 14.5px; line-height: 1.35; }
+#aura-lp .faq-item p { margin: 10px 0 0; color: var(--brown-mid); font-size: 14px; }
+#aura-lp .faq-item > summary::after { background: var(--sand-light); }
+#aura-lp .sticky {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 20; display: none;
+    background: var(--brown-deep); color: var(--sand-light);
+    padding: 10px max(16px, env(safe-area-inset-right, 0px)) calc(10px + env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px));
+    align-items: center; justify-content: space-between; gap: 12px;
+    box-shadow: 0 -6px 20px rgba(43,28,18,0.25);
+    transform: translateY(100%); visibility: hidden; transition: transform .25s ease, visibility .25s;
+  }
+#aura-lp .sticky.on { transform: none; visibility: visible; }
+#aura-lp .sticky .info { font-size: 12.5px; font-weight: 600; line-height: 1.3; }
+#aura-lp .sticky .info b { font-family: 'Archivo Black', sans-serif; font-weight: 400; font-size: 18px; margin-right: 6px; }
+#aura-lp .sticky .info s { color: #c9b3a0; font-weight: 500; }
+#aura-lp .sticky .btn { background: var(--peach); color: var(--brown-deep); border-color: var(--peach); padding: 10px 20px; font-size: 14px; white-space: nowrap; }
+@media (max-width: 720px) {#aura-lp .sticky { display: flex; }
+#aura-lp footer { padding-bottom: 90px !important; }
+ }
+#aura-lp .center { text-align: center; }
+#aura-lp .cta-row { text-align: center; margin-top: 30px; }
+#aura-lp .final p { color: var(--brown-mid); max-width: 42ch; margin: 0 auto; font-size: 14px; }
+#aura-lp footer { text-align: center; padding-block: 24px; font-size: 12px; color: var(--brown-mid); }
+@media (prefers-reduced-motion: reduce) {#aura-lp, #aura-lp * { transition: none !important; scroll-behavior: auto !important; }
+ }
+
+</style>
+<div id="aura-lp">
+
+
+<header>
+  <img class="logo" src="https://aura-animale.github.io/img/formation/image-1.png" alt="Aura Animale">
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <span class="eyebrow">90 jours pour passer du doute à la pratique</span>
+    <h1>Pas besoin d'un don pour te connecter aux animaux. <span class="script">Je t'apprends à te faire confiance.</span></h1>
+    <p>Une méthode simple et personnalisée,<br>à un rythme compatible avec une vie bien remplie.</p>
+    <div class="facts">
+      <span class="fact">🗓️ 3 mois</span>
+      <span class="fact">💻 En ligne</span>
+      <span class="fact">👥 5 places max</span>
+    </div>
+    <a href="https://ig.me/m/aura_animale" class="btn" id="heroBtn">Je réserve ma place</a>
+    <span class="places">Prix de lancement : 200 € <s>300 €</s><small>pour le premier groupe de 5</small></span>
+    <nav class="jump" aria-label="Aller à"><a href="#progression">Programme</a><a href="#tarif">Tarif</a><a href="#faq">Questions</a></nav>
+  </div>
+</section>
+
+<section class="block-peach">
+  <div class="wrap">
+    <span class="eyebrow-label">Pour qui ?</span>
+    <h2 class="title">Tu te reconnais ?</h2>
+    <div class="pitch">
+      <ul class="checks">
+        <li><span>Tu ressens déjà des choses avec les animaux ?</span></li>
+        <li><span>Tu as envie d'aller plus loin ?<small>Peut-être qu'un animal vient d'entrer dans ta vie, ou d'en sortir.</small></span></li>
+        <li><span>Mais tu ne sais pas par où commencer ?</span></li>
+      </ul>
+      <p class="punch">Je t'accompagne 3 mois, en petit groupe,<br>pour pratiquer et arrêter de douter.</p>
+    </div>
+  </div>
+</section>
+
+<section class="block-brown promise">
+  <div class="wrap">
+    <span class="eyebrow-label">La promesse</span>
+    <blockquote>Dans 3 mois, tu ne te demanderas plus si tu inventes.</blockquote>
+    <span class="script">Tu auras testé, pratiqué à ton rythme, et trouvé ta propre façon de te connecter aux animaux.</span>
+  </div>
+</section>
+
+<section class="block-peach" id="progression">
+  <div class="wrap">
+    <span class="eyebrow-label">Le programme</span>
+    <h2 class="title">Ta progression sur 3 mois</h2>
+    <div class="months-card"><div class="months">
+        <div class="month"><span class="m">Mois 1</span><h3>Te connecter</h3><p>Tu testes des techniques : danse, musique, respiration…</p><div class="take">Tu repars avec celles qui te conviennent.</div></div>
+        <div class="month"><span class="m">Mois 2</span><h3>Te faire confiance</h3><p>Tu fais le tri entre ressenti et imagination, avec le groupe.</p><div class="take">Tu repars avec ta façon de vérifier.</div></div>
+        <div class="month"><span class="m">Mois 3</span><h3>Poser ta pratique</h3><p>Ta place, celle de l'animal, ton éthique.</p><div class="take">Tu repars avec ta méthode à toi.</div></div>
+    </div></div>
+    <p class="recap-label">Et aussi :</p>
+    <div class="chips"><span class="chip">Ta boîte à outils</span><span class="chip">Ton carnet de pratique</span><span class="chip">Ton cadre éthique</span></div>
+  </div>
+</section>
+
+<section id="contenu">
+  <div class="wrap">
+    <span class="eyebrow-label">L'accompagnement</span>
+    <h2 class="title">Comment ça se passe</h2>
+    <p class="hint">Touche une étape pour voir le détail.</p>
+    <div class="steps">
+      <details class="step"><summary><span class="st"><span class="st-top"><h3>Le point de départ</h3><span class="dur">30 min · en individuel</span></span><span class="teaser">On fait connaissance, j'adapte à toi.</span></span></summary><p>Avant qu'on se voie, tu réponds à un petit questionnaire et tu fais le test du canal intuitif. Tu vois comment tu captes le plus naturellement : par les images, les sons, le ressenti… Ensuite on en parle ensemble pour comprendre quels sont tes objectifs. Je m'appuie sur tout ça pour adapter les 3 mois.</p></details>
+      <details class="step"><summary><span class="st"><span class="st-top"><h3>La session de lancement</h3><span class="dur">2h · en groupe</span></span><span class="teaser">L'éthique et une première pratique.</span></span></summary><p>Les bases, sans jargon. On pose le cadre éthique et tu apprends à reconnaître les petites voix qui pourraient te parasiter. Puis une première connexion en direct, toutes ensemble, que je guide.</p></details>
+      <details class="step"><summary><span class="st"><span class="st-top"><h3>Les pratiques du mois</h3><span class="dur">1h par mois · en groupe</span></span><span class="teaser">Un thème, une connexion, un débrief.</span></span></summary><p>Un thème par mois. Pendant 30 min, on se connecte au même animal, et ensuite on compare nos ressentis. Quand plusieurs captent la même chose, tu sais que tu n'as pas inventé.</p></details>
+      <details class="step"><summary><span class="st"><span class="st-top"><h3>Le WhatsApp</h3><span class="dur">à ton rythme</span></span><span class="teaser">Tes connexions, tes questions. Réponse sous 48h.</span></span></summary><p>Tu l'utilises comme tu veux :<br>• <b>dans le groupe</b>, pour partager tes connexions du moment et échanger avec les autres ;<br>• <b>en direct avec moi</b>, pour une question ou un doute (réponse sous 48h).</p></details>
+      <details class="step"><summary><span class="st"><span class="st-top"><h3>Ton carnet de pratique</h3><span class="dur">à ton rythme</span></span><span class="teaser">Tes pratiques, tes notes, ta boîte à outils.</span></span></summary><p>Une petite appli à ouvrir sur ton téléphone, où tu trouveras notamment :<br>• plus de 20 pratiques à tester, pour garder celles qui te parlent et construire ta boîte à outils ;<br>• un espace pour préparer ta connexion et poser ton éthique, que tu construis petit à petit avec tes propres règles ;<br>• un bilan pour prendre du recul.</p><div class="phones" aria-hidden="false"><div class="phone p1"><div class="scr"><img alt="Écran Pratiques du carnet" src="https://aura-animale.github.io/img/formation/image-2.jpg"></div></div><div class="phone p2"><div class="scr"><img alt="Écran Posture du carnet" src="https://aura-animale.github.io/img/formation/image-3.jpg"></div></div></div><p class="phones-cap">Aperçu : appli en construction.</p></details>
+      <details class="step"><summary><span class="st"><span class="st-top"><h3>Ton heure avec moi</h3><span class="dur">1h · en individuel</span></span><span class="teaser">Toi, ton animal et moi, en visio.</span></span></summary><p>En visio, quand tu en as besoin. Tu viens avec un doute, une connexion qui t'a intriguée, ou une pratique à creuser. On peut regarder ensemble ce qui marche pour toi, et on fait le point sur ta façon de faire.</p></details>
+    </div>
+    <div class="total">Au total : 1h30 en individuel + 5h en groupe + WhatsApp</div>
+  </div>
+</section>
+
+<section class="block-lavender">
+  <div class="wrap">
+    <span class="eyebrow-label">Pourquoi ce format ?</span>
+    <h2 class="title">Simple, souple, et jamais seule</h2>
+    <div class="args">
+      <div class="arg"><h3>Sur-mesure</h3><p>Avec ton animal, avec d'autres animaux, selon ce que tu veux. Je suis là et j'adapte.</p></div>
+      <div class="arg"><h3>Souple</h3><p>WhatsApp à ton rythme, pas de planning rigide.</p></div>
+      <div class="arg"><h3>Simple</h3><p>Une méthode accessible, sans jargon.</p></div>
+      <div class="arg"><h3>Validé par le groupe</h3><p>Tes ressentis sont confrontés à ceux des autres, et aux miens. Tu n'es pas seule face à tes doutes.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="block-peach">
+  <div class="wrap">
+    <div class="about-grid">
+      <div class="about-photo"><img src="https://aura-animale.github.io/img/formation/image-4.png" alt="Aurélie et son chien Bianco"></div>
+      <div class="about-text">
+        <span class="eyebrow-label" style="text-align:inherit">Pourquoi moi ?</span>
+        <h2>Je n'avais aucun don <span class="script">(et jamais médité)</span></h2>
+        <p>Ingénieure de formation, totalement dans mon mental (et je le suis encore aujourd'hui). J'ai galéré, j'ai douté, testé plein de méthodes auprès de plusieurs formatrices, avant de trouver ma façon de faire.</p>
+        <p>Et maintenant, je t'aide à trouver la tienne : pas une méthode unique à suivre à la lettre, mais des pistes concrètes. En direct, en petit groupe, et sans jugement.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="tarif">
+  <div class="wrap">
+    <span class="eyebrow-label">Le tarif</span>
+    <h2 class="title">Rejoindre le premier groupe</h2>
+    <div class="price-card">
+      <span class="tag">Prix de lancement</span>
+      <h3>90 jours pour te faire confiance</h3>
+      <div class="price">200 €<s>300 €</s><span class="g">premier groupe de 5</span></div>
+      <a href="https://ig.me/m/aura_animale" class="btn">Je réserve ma place</a>
+    </div>
+  </div>
+</section>
+
+<section class="block-pink" id="faq">
+  <div class="wrap">
+    <span class="eyebrow-label">Questions fréquentes</span>
+    <h2 class="title">Avant de te lancer</h2>
+    <details class="faq-item"><summary><h3>1h de groupe par mois, ça suffit pour progresser ?</h3></summary><p>Cette heure sert à confirmer ce que tu ressens, avec un retour de moi et du groupe. Le reste se fait à ton rythme : ton carnet pour pratiquer, le WhatsApp pour tes questions (réponse sous 48h) et ton heure en individuel avec moi.</p></details>
+    <details class="faq-item"><summary><h3>Pourquoi 100 % en ligne ?</h3></summary><p>Le groupe vient de toute la France. Tu pratiques de chez toi, avec tes propres animaux, là où ta pratique va continuer à vivre après les 3 mois.</p></details>
+    <details class="faq-item"><summary><h3>Est-ce que je serai communicatrice animale professionnelle à la fin ?</h3></summary><p>Non. C'est un premier pas, pas une formation complète ni une certification. Communiquer avec un animal demande aussi d'apprendre à se connaître et à faire le tri entre ce qui vient de toi et ce qui vient de lui. Ça prend du temps, au-delà des 3 mois.</p></details>
+    <details class="faq-item"><summary><h3>Et si je n'ai jamais médité ?</h3></summary><p>Moi non plus, au départ. Pas besoin de prérequis : on part de ce que tu ressens déjà (ou pas !).</p></details>
+    <details class="faq-item"><summary><h3>Je n'ai pas d'animal, c'est possible ?</h3></summary><p>Oui. Tu peux pratiquer avec les animaux de ton entourage ou ceux du groupe. On définit ça ensemble au point de départ.</p></details>
+    <details class="faq-item"><summary><h3>Combien de temps faut-il y consacrer ?</h3></summary><p>Environ 1h de groupe par mois, plus ce que tu veux pratiquer entre les sessions. Le WhatsApp se lit quand tu as un moment.</p></details>
+  </div>
+</section>
+
+<section class="final center">
+  <div class="wrap">
+    <span class="eyebrow-label">Une question ?</span>
+    <h2 class="title">Écris-moi en DM</h2>
+    <p>Pas sûre que ce soit pour toi ? On en parle sur Instagram, sans engagement. Si tu préfères, on peut aussi s'appeler 15 min, gratuitement, avant que tu te décides.</p>
+    <div class="cta-row"><a href="https://ig.me/m/aura_animale" class="btn">Écrire sur Instagram</a></div>
+  </div>
+</section>
+
+<div class="sticky" id="sticky" aria-label="Réserver ma place">
+  <span class="info"><b>200 €</b><s>300 €</s><br>premier groupe de 5</span>
+  <a href="https://ig.me/m/aura_animale" class="btn">Je réserve</a>
+</div>
+
+<footer>
+  Aurélie - Aura Animale — Communication animale
+  <br>
+  <a href="https://aura-animale.github.io/cgv.html">CGV</a>
+</footer>
+
+<script>
+(function () {
+  var bar = document.getElementById('sticky'), hero = document.getElementById('heroBtn'), tarif = document.getElementById('tarif');
+  if (!bar || !hero || !tarif) return;
+  function update() {
+    var h = hero.getBoundingClientRect(), r = tarif.getBoundingClientRect(), vh = window.innerHeight;
+    var show = h.bottom < 0 && !(r.top < vh * 0.85 && r.bottom > 0);
+    bar.classList.toggle('on', show);
+  }
+  window.addEventListener('scroll', update, { passive: true });
+  window.addEventListener('resize', update);
+  update();
+})();
+</script>
+
+</div>
