@@ -1,0 +1,13 @@
+{
+  "name": "90 jours pour te faire confiance · Mon carnet",
+  "short_name": "90 jours",
+  "description": "Carnet de pratique de l'accompagnement 90 jours pour te faire confiance, par Aura Animale.",
+  "start_url": "https://aura-animale.systeme.io/1ccb9fba",
+  "display": "standalone",
+  "background_color": "#FBEAD9",
+  "theme_color": "#6b4a34",
+  "icons": [
+    { "src": "https://aura-animale.github.io/img/carnet-90j/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "https://aura-animale.github.io/img/carnet-90j/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
